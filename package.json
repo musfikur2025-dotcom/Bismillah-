@@ -4,14 +4,14 @@
   "private": true,
   "scripts": { "dev": "next dev -H 0.0.0.0", "build": "next build", "start": "next start -H 0.0.0.0" },
   "dependencies": {
-    " better-sqlite3": "*", 
+    "better-sqlite3": "*", 
     "@google/genai": "^1.0.0",
     "googleapis": "^144.0.0",
     "next": "^15.1.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
- "devDependencies": {
+  "devDependencies": {
     "@libsql/client": "^0.14.0",
     "@types/better-sqlite3": "^7.6.12",
     "@types/node": "^22.0.0",

@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body { background: #05080f; color: #dbe7f3; overscroll-behavior: none; }
+body { font-family: system-ui, -apple-system, "Noto Sans Bengali", "Segoe UI", sans-serif; }
+.orb { animation: orb var(--d, 4s) ease-in-out infinite; transition: background .4s, box-shadow .4s; }
+.ring { animation: spin var(--d, 4s) linear infinite; transition: border-color .4s; }
+@keyframes orb { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.14); } }
+@keyframes spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .orb, .ring { animation: none; } }

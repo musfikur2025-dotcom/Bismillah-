@@ -1,5 +1,5 @@
 import { NextRequest } from "next/server";
-import { saveCode } from "@/lib/google";
+import { saveCode } from "@/google";
 
 export const dynamic = "force-dynamic";
 
